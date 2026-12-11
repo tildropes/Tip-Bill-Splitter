@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip Bill Splitter</title>
+    <link rel="stylesheet" href="bill-splitter.css">
+    <script src="bill-splitter.js" defer></script>
+</head>
+<body>
+<main class="calculator">
+    <h1>Tip & Bill Splitter</h1>
+    <p>Split the bill fairly with your group</p>
+
+    <form id="split-form">
+        <label for="bill">Bill amount (£) </label>
+        <input
+            id = "bill"
+            type="number"
+            min="0.00"
+            step="0.01"
+            placeholder = "e.g. 80"
+            required
+        >
+
+        <label for="tip">Tip Percentage (%)</label>
+        <input
+        id = "tip"
+        type="number"
+        min="0"
+        step="any"
+        placeholder = "e.g. 10%"
+        required
+        >
+
+        <label for = "people">Number of people</label>
+        <input
+        id = "people"
+        type="number"
+        min="1"
+        step="1"
+        placeholder = "e.g. 4"
+        required
+        >
+    </form>
+    <p id = "error" role = "alert" aria-live="polite"></p>
+
+    <section class = "results" aria-live="polite">
+
+        <h2>Bill summary</h2>
+        <p>Tip amount: <strong id="tip_amount">-</strong> </p>
+        <p>Total bill: <strong id = "total">-</strong></p>
+        <p>Per person: <strong id = "per_person">-</strong></p>
+
+
+    </section>
+</main>
+
+
+</body>
+</html>
